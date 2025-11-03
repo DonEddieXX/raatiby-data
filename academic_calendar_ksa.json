@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "years": [
+    {
+      "id": "2025-2026",
+      "startYear": 2025,
+      "endYear": 2026,
+      "updatedAt": "2025-11-03",
+      "events": [
+        { "id": "301", "title_ar": "بداية إجازة نهاية العام الدراسي 1446-1447 نهاية دوام يوم الخميس 1 / 1 /1447 هــ", "title_en": "Start of end-of-year break 1446–1447 (end of day Thu 01-01-1447 AH)", "start": "2025-06-26", "category": "break" },
+        { "id": "302", "title_ar": "عودة المشرفين والهيئتين التعليمية والإدارية بالمدارس", "title_en": "Return of supervisors and teaching/administrative staff", "start": "2025-08-12", "category": "term" },
+        { "id": "303", "title_ar": "عودة المعلمين الممارسين للتدريس", "title_en": "Return of teaching staff", "start": "2025-08-17", "category": "term" },
+        { "id": "304", "title_ar": "بداية الدراسة للعام الدراسي 1447-1448", "title_en": "Start of the academic year 1447–1448 AH", "start": "2025-08-24", "category": "term" },
+        { "id": "305", "title_ar": "إجازة اليوم الوطني", "title_en": "National Day Holiday", "start": "2025-09-23", "category": "holiday" },
+        { "id": "306", "title_ar": "إجازة إضافية", "title_en": "Additional Holiday", "start": "2025-10-12", "category": "break" },
+        { "id": "307", "title_ar": "إجازة الخريف", "title_en": "Autumn Break", "start": "2025-11-21", "category": "break" },
+        { "id": "308", "title_ar": "إجازة إضافية", "title_en": "Additional Holiday", "start": "2025-12-11", "category": "break" },
+        { "id": "309", "title_ar": "إجازة منتصف العام الدراسي", "title_en": "Mid-year Break", "start": "2026-01-09", "category": "break" },
+        { "id": "310", "title_ar": "إجازة يوم التأسيس", "title_en": "Founding Day Holiday", "start": "2026-02-22", "category": "holiday" },
+        { "id": "311", "title_ar": "إجازة عيد الفطر", "title_en": "Eid al-Fitr Holiday", "start": "2026-03-06", "category": "holiday" },
+        { "id": "315", "title_ar": "يوم العلَم السعودي", "title_en": "Saudi Flag Day", "start": "2026-03-11", "category": "holiday" },
+        { "id": "312", "title_ar": "إجازة عيد الأضحى", "title_en": "Eid al-Adha Holiday", "start": "2026-05-22", "category": "holiday" }
+      ]
+    },
+    {
+      "id": "2026-2027",
+      "startYear": 2026,
+      "endYear": 2027,
+      "updatedAt": "2025-11-03",
+      "events": [
+        { "id": "313", "title_ar": "بداية إجازة نهاية العام الدراسي", "title_en": "Start of end-of-year break", "start": "2026-06-25", "category": "break" },
+        { "id": "314", "title_ar": "بداية العام الدراسي 1448 - 1449 هـ", "title_en": "Start of the academic year 1448–1449 AH", "start": "2026-08-23", "category": "term" }
+      ]
+    }
+  ]
+}
